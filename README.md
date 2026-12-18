@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
 | [0125-valid-palindrome](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0125-valid-palindrome) |
 ## String
 |  |
@@ -27,8 +28,10 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
