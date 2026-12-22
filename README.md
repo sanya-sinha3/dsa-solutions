@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0125-valid-palindrome) |
+| [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
 ## Array
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0904-fruit-into-baskets](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanya-sinha3/dsa-solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -59,5 +61,26 @@
 ## Hash Table
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0904-fruit-into-baskets](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0904-fruit-into-baskets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
