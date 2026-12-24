@@ -26,6 +26,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0125-valid-palindrome) |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+| [0383-ransom-note](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0383-ransom-note) |
 ## Array
 |  |
 | ------- |
@@ -62,6 +63,7 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+| [0383-ransom-note](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0383-ransom-note) |
 | [0904-fruit-into-baskets](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0904-fruit-into-baskets) |
 ## Bit Manipulation
 |  |
@@ -83,4 +85,8 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
