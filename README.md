@@ -32,6 +32,7 @@
 | ------- |
 | [0015-3sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
+| [0036-valid-sudoku](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0036-valid-sudoku) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -64,6 +65,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0036-valid-sudoku) |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0383-ransom-note) |
@@ -109,4 +111,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
