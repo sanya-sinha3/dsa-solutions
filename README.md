@@ -34,6 +34,7 @@
 | [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0904-fruit-into-baskets](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanya-sinha3/dsa-solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
@@ -41,6 +42,7 @@
 | ------- |
 | [0015-3sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
+| [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Binary Search
 |  |
 | ------- |
@@ -63,6 +65,7 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+| [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0383-ransom-note) |
 | [0904-fruit-into-baskets](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0904-fruit-into-baskets) |
 ## Bit Manipulation
@@ -88,5 +91,22 @@
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0383-ransom-note) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
