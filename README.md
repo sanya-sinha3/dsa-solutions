@@ -26,6 +26,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0125-valid-palindrome) |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+| [0242-valid-anagram](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0383-ransom-note) |
 ## Array
 |  |
@@ -43,6 +44,7 @@
 | ------- |
 | [0015-3sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
+| [0242-valid-anagram](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Binary Search
 |  |
@@ -67,6 +69,7 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0036-valid-sudoku) |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
+| [0242-valid-anagram](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0383-ransom-note) |
 | [0904-fruit-into-baskets](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0904-fruit-into-baskets) |
