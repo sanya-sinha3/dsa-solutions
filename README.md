@@ -24,6 +24,7 @@
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0125-valid-palindrome) |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0242-valid-anagram) |
@@ -34,6 +35,7 @@
 | [0015-3sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
 | [0036-valid-sudoku](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0049-group-anagrams) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -44,6 +46,7 @@
 | ------- |
 | [0015-3sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Binary Search
@@ -68,6 +71,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0049-group-anagrams) |
 | [0187-repeated-dna-sequences](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
