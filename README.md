@@ -45,6 +45,7 @@
 | [0347-top-k-frequent-elements](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0454-4sum-ii](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0454-4sum-ii) |
 | [0704-binary-search](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanya-sinha3/dsa-solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
@@ -63,6 +64,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/sanya-sinha3/dsa-solutions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanya-sinha3/dsa-solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
